@@ -1,0 +1,6 @@
+{
+  "name": "ErgoBreak — Academic Wellness & Movement System",
+  "description": "AI-powered student and faculty wellness monitoring system supporting healthy study, work, hydration, and break habits aligned with SDG 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
